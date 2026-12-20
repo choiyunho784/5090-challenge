@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>5090 챌린지 — 공모전 상금으로 RTX 5090 컴퓨터 사기</title>
+<meta name="description" content="공모전 상금으로 RTX 5090 풀세팅 본체를 사는 중. 지금까지 응모한 공모전 28개와 상금, 결과를 여기에 적어 둔다.">
+<meta name="theme-color" content="#06080b">
+<meta property="og:title" content="공모전 상금으로 RTX 5090 컴퓨터 사기">
+<meta property="og:description" content="지금까지 응모한 공모전 28개 · 번 돈 0원 · 1등 상금 총합 5,070만 원. 도전 기록을 다 적어 둔 페이지.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --bg:#06080b; --panel:#0e1218; --panel2:#131922; --line:rgba(255,255,255,.075);
+  --text:#f1f5f9; --muted:#8a95a7; --dim:#5f6a7c;
+  --lime:#b8ff2c; --blue:#6cb6ff; --green:#4ade80; --amber:#fbbf24;
+  --radius:16px;
+}
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body {
+  margin:0; color:var(--text); line-height:1.5;
+  font-family:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", Roboto, sans-serif;
+  background:
+    radial-gradient(900px 480px at 50% -180px, rgba(184,255,44,.16), transparent 62%),
+    radial-gradient(700px 420px at 100% 2%, rgba(108,182,255,.10), transparent 60%),
+    var(--bg);
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
+}
+.wrap { max-width:980px; margin:0 auto; padding:18px 16px 56px; }
+a { color:inherit; }
+
+/* top bar */
+.top { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:4px 2px 0; }
+.brand { display:flex; align-items:center; gap:8px; font-weight:800; letter-spacing:.08em; font-size:12px; }
+.brand .dot { width:8px; height:8px; border-radius:50%; background:var(--lime); box-shadow:0 0 0 4px rgba(184,255,44,.14), 0 0 14px rgba(184,255,44,.8); }
+.brand span.kr { letter-spacing:0; font-size:13px; color:var(--muted); font-weight:700; }
+.top .since { font-size:11px; color:var(--dim); font-variant-numeric:tabular-nums; }
+
+/* hero */
+.hero { padding:26px 2px 6px; }
+.kicker {
+  display:inline-block; font-size:11px; font-weight:700; letter-spacing:.04em; color:var(--lime);
+  border:1px solid rgba(184,255,44,.35); background:rgba(184,255,44,.07); border-radius:999px; padding:4px 10px;
+}
+h1 {
+  margin:12px 0 10px; font-size:clamp(27px, 8.2vw, 52px); line-height:1.14; font-weight:900; letter-spacing:-.03em;
+  background:linear-gradient(96deg, #ffffff 0%, #d8ff8a 38%, #b8ff2c 55%, #45e6c0 80%, #6cb6ff 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+h1 .line2 { display:block; }
+.lead { margin:0; color:var(--muted); font-size:14.5px; max-width:640px; }
+.lead b { color:#dfe7f1; font-weight:700; }
+
+/* stats */
+.stats { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-top:22px; }
+.stat {
+  position:relative; background:linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,0)) , var(--panel);
+  border:1px solid var(--line); border-radius:var(--radius); padding:14px 14px 13px; overflow:hidden;
+}
+.stat::after { content:""; position:absolute; inset:0 0 auto 0; height:1px; background:linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent); }
+.stat .lab { font-size:11.5px; color:var(--muted); font-weight:600; }
+.stat .val { margin-top:6px; font-size:clamp(21px, 5.6vw, 30px); font-weight:900; letter-spacing:-.02em; line-height:1.15; font-variant-numeric:tabular-nums; }
+.stat .sub { margin-top:5px; font-size:11.5px; color:var(--dim); }
+.stat.money .val { color:var(--lime); text-shadow:0 0 22px rgba(184,255,44,.35); }
+.stat.goal .val { font-size:clamp(17px, 4.6vw, 23px); }
+.stat.cnt .val { color:#cfe6ff; }
+.stat.sum .val { color:#ffe08a; }
+.stat.sum .val small, .stat.money .val small { font-size:.55em; font-weight:800; margin-left:2px; }
+
+/* progress */
+.prog { margin-top:12px; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:14px; }
+.prog .prow { display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:12px; color:var(--muted); }
+.prog .prow b { color:var(--text); font-size:13px; }
+.bar { margin-top:10px; height:10px; border-radius:999px; background:rgba(255,255,255,.07); overflow:hidden; position:relative; }
+.bar i { position:absolute; left:0; top:0; bottom:0; width:6px; border-radius:999px; background:var(--lime); box-shadow:0 0 14px rgba(184,255,44,.9); }
+.prog .pfoot { margin-top:8px; font-size:11.5px; color:var(--dim); }
+
+/* section head + chips */
+.sec { margin-top:30px; display:flex; align-items:flex-end; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.sec h2 { margin:0; font-size:20px; font-weight:900; letter-spacing:-.02em; }
+.sec .sh { font-size:12px; color:var(--muted); }
+.chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+.chip {
+  appearance:none; font:inherit; font-size:12.5px; font-weight:700; color:var(--muted);
+  background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:8px 12px; cursor:pointer;
+  display:inline-flex; align-items:center; gap:6px; -webkit-tap-highlight-color:transparent;
+}
+.chip b { font-weight:800; font-size:11.5px; color:var(--dim); font-variant-numeric:tabular-nums; }
+.chip.active { color:#0b1200; background:var(--lime); border-color:var(--lime); }
+.chip.active b { color:rgba(11,18,0,.7); }
+.shown { margin-top:10px; font-size:11.5px; color:var(--dim); }
+
+/* list */
+.list { display:grid; gap:12px; margin-top:12px; }
+@media (min-width:760px) {
+  .stats { grid-template-columns:repeat(4, minmax(0,1fr)); }
+  .list { grid-template-columns:1fr 1fr; }
+  .hero { padding-top:40px; }
+}
+.contest {
+  position:relative; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:15px 15px 14px;
+  display:flex; flex-direction:column; gap:6px; overflow:hidden;
+}
+.contest[hidden] { display:none; }
+.contest::before {
+  content:""; position:absolute; left:0; top:0; bottom:0; width:3px;
+  background:linear-gradient(180deg, var(--lime), rgba(184,255,44,0));
+  opacity:.0; transition:opacity .2s;
+}
+.contest:hover::before { opacity:.9; }
+.c-top { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.num { font-size:11.5px; font-weight:800; color:var(--dim); letter-spacing:.06em; font-variant-numeric:tabular-nums; }
+.badge { display:inline-flex; align-items:center; gap:6px; font-size:11.5px; font-weight:800; border-radius:999px; padding:4px 9px 4px 8px; white-space:nowrap; }
+.badge i { width:6px; height:6px; border-radius:50%; background:currentColor; }
+.b-done { color:var(--blue); background:rgba(108,182,255,.11); }
+.b-rep { color:var(--green); background:rgba(74,222,128,.11); }
+.b-wip { color:var(--amber); background:rgba(251,191,36,.11); }
+.contest h3 { margin:2px 0 0; font-size:16px; line-height:1.32; font-weight:800; letter-spacing:-.01em; }
+.work { margin:0; font-size:13px; color:#c9d3e1; font-weight:600; }
+.c-line { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 8px; margin-top:2px; }
+.field { font-size:11px; font-weight:700; color:#b7c2d3; background:rgba(255,255,255,.06); border:1px solid var(--line); border-radius:6px; padding:2px 6px; white-space:nowrap; }
+.prize { font-size:13.5px; font-weight:800; color:var(--lime); }
+.dates { margin:0; font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.note { margin:0; font-size:12px; color:#98a3b5; }
+.note::before { content:"→ "; color:var(--dim); }
+.links { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+.links a {
+  display:inline-flex; align-items:center; gap:5px; text-decoration:none; font-size:12px; font-weight:700;
+  color:#d9f99d; background:rgba(184,255,44,.08); border:1px solid rgba(184,255,44,.28); border-radius:999px; padding:5px 10px;
+}
+.links a span { font-size:11px; opacity:.8; }
+
+/* foot */
+.foot { margin-top:26px; border-top:1px solid var(--line); padding-top:16px; font-size:12px; color:var(--muted); display:grid; gap:10px; }
+.legend { display:grid; gap:6px; }
+.legend .lg { display:flex; align-items:baseline; gap:8px; }
+.legend .lg .badge { flex:none; transform:translateY(2px); }
+.fine { font-size:11.5px; color:var(--dim); }
+.sign { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:11.5px; color:var(--dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand"><span class="dot"></span>5090 CHALLENGE <span class="kr">· 공모전 기록장</span></div>
+    <div class="since">2026.12.18 시작</div>
+  </header>
+
+  <section class="hero">
+    <span class="kicker">공모전 상금으로 컴퓨터 바꾸기 프로젝트</span>
+    <h1>공모전 상금으로<span class="line2">RTX 5090 컴퓨터 사기</span></h1>
+    <p class="lead">아이디어, 영상, 글, 디자인 가리지 않고 공모전에 나가고 있다. <b>상금만 모아서 RTX 5090 풀세팅 본체</b>를 사는 게 목표. 응모한 공모전은 하나도 빠짐없이 여기에 적어 둔다.</p>
+  </section>
+
+  <section class="stats" aria-label="요약">
+    <div class="stat money">
+      <div class="lab">지금까지 번 돈</div>
+      <div class="val">0<small>원</small></div>
+      <div class="sub">아직 결과 나온 공모전이 없음</div>
+    </div>
+    <div class="stat goal">
+      <div class="lab">목표</div>
+      <div class="val">RTX 5090<br>풀세팅 본체</div>
+      <div class="sub">받은 상금 전부 여기에</div>
+    </div>
+    <div class="stat cnt">
+      <div class="lab">도전한 공모전</div>
+      <div class="val">28<small style="font-size:.55em;font-weight:800;margin-left:2px">개</small></div>
+      <div class="sub">접수 완료 22 · 진행 중 6</div>
+    </div>
+    <div class="stat sum">
+      <div class="lab">1등 상금 총합</div>
+      <div class="val">5,070<small>만 원</small></div>
+      <div class="sub">1등 상금이 공개된 24개 대회 합계</div>
+    </div>
+  </section>
+
+  <section class="prog" aria-label="진행률">
+    <div class="prow"><span>모은 돈 <b>0원</b></span><span>목표 <b>RTX 5090 풀세팅 본체</b></span></div>
+    <div class="bar"><i></i></div>
+    <div class="pfoot">0% · 아직 걸음마 단계. 첫 상금 들어오면 여기부터 바뀐다.</div>
+  </section>
+
+  <section>
+    <div class="sec">
+      <h2>도전 기록</h2>
+      <span class="sh">총 28개 · 1등 상금 높은 순</span>
+    </div>
+    <div class="chips" role="group" aria-label="상태 필터">
+      <button class="chip active" data-filter="all">전체 <b>28</b></button>
+      <button class="chip" data-filter="done">접수 완료 <b>18</b></button>
+      <button class="chip" data-filter="replied">회신 확인 <b>4</b></button>
+      <button class="chip" data-filter="wip">진행 중 <b>6</b></button>
+    </div>
+    <div class="shown" id="shown">전체 28개 보는 중</div>
+    <div class="list" id="list">
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">01</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>뉴테이크 AI 영상 공모전</h3>
+  <p class="work">《THE SCENE YOU NEVER SHOT》 · 《NG 없는 감독》 2편 출품</p>
+  <div class="c-line">
+    <span class="field">AI 영상</span>
+    <span class="prize">종합 대상 1,000만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.05 · 발표 2027.01.22</p>
+  <div class="links"><a href="https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05/watch/01a289c0caf0738a85ae55d8dc69dc16" target="_blank" rel="noopener">① THE SCENE YOU NEVER SHOT <span>↗</span></a><a href="https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05/watch/01a289c4b3b7069b33b3413b06a0a30" target="_blank" rel="noopener">② NG 없는 감독 <span>↗</span></a></div>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">02</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>울산항 해상 벙커링 솔루션 아이디어 공모전</h3>
+  <div class="c-line">
+    <span class="field">아이디어</span>
+    <span class="prize">최우수 500만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.08 · 발표 2027.02</p>
+  <p class="note">신청서·제안서 PDF 2종 메일로 냄</p>
+</article>
+<article class="contest" data-status="replied">
+  <div class="c-top"><span class="num">03</span><span class="badge b-rep"><i></i>회신 확인</span></div>
+  <h3>2026 여성정책 숏폼 공모전</h3>
+  <p class="work">《엄마 폰만 울린다》</p>
+  <div class="c-line">
+    <span class="field">숏폼 영상</span>
+    <span class="prize">대상 300만 원 (총 2,300만 원·16점)</span>
+  </div>
+  <p class="dates">마감 2026.12.31 · 발표 2027.01.13</p>
+  <p class="note">영상은 발표 때까지 일부 공개로 두는 중</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">04</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>2027 K-디카시저널 디카시 신춘문예</h3>
+  <p class="work">디카시 5편</p>
+  <div class="c-line">
+    <span class="field">문학·디카시</span>
+    <span class="prize">1등 300만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.30</p>
+  <p class="note">사진 5장 + 작품 5편 메일로 냄</p>
+</article>
+<article class="contest" data-status="replied">
+  <div class="c-top"><span class="num">05</span><span class="badge b-rep"><i></i>회신 확인</span></div>
+  <h3>2027 시산맥 신춘문예 — 시부문</h3>
+  <p class="work">시 6편</p>
+  <div class="c-line">
+    <span class="field">문학·시</span>
+    <span class="prize">300만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.20 · 당선작 2027 봄호 발표</p>
+</article>
+<article class="contest" data-status="wip">
+  <div class="c-top"><span class="num">06</span><span class="badge b-wip"><i></i>진행 중</span></div>
+  <h3>좋은생각 제22회 생활문예대상</h3>
+  <p class="work">수필 《잔액이 부족합니다》</p>
+  <div class="c-line">
+    <span class="field">문학·수필</span>
+    <span class="prize">대상 300만 원</span>
+  </div>
+  <p class="dates">마감 2027.02.15</p>
+  <p class="note">원고는 다 넣었고 주소 칸만 마무리하면 제출</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">07</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>2026 구강보건 작품 공모전</h3>
+  <p class="work">《치태 왕국의 반란》 (2분 29초)</p>
+  <div class="c-line">
+    <span class="field">영상·UCC</span>
+    <span class="prize">대상 300만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.20 · 1차 발표 2027.02.26</p>
+  <p class="note">신청서랑 영상 메일로 냄</p>
+</article>
+<article class="contest" data-status="wip">
+  <div class="c-top"><span class="num">08</span><span class="badge b-wip"><i></i>진행 중</span></div>
+  <h3>GenRank.com 개발·영상 공모전 2027</h3>
+  <p class="work">영상 《2 대 2 대 2》 · 앱 「AI 6인 표심」</p>
+  <div class="c-line">
+    <span class="field">개발·영상</span>
+    <span class="prize">트랙별 1위 300만 원 (총 1,000만 원)</span>
+  </div>
+  <p class="dates">마감 2027.01.11 · 발표 2027.01.19</p>
+  <p class="note">12.21 00:00에 접수가 열려서 그때 바로 낼 예정</p>
+  <div class="links"><a href="https://youtu.be/LGT8pNVKIHo" target="_blank" rel="noopener">영상 보기 <span>↗</span></a><a href="https://korean-ai-vote-atlas.lovable.app/" target="_blank" rel="noopener">앱 보기 <span>↗</span></a></div>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">09</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>사랑의열매 배분사업 아이디어 공모전</h3>
+  <div class="c-line">
+    <span class="field">아이디어</span>
+    <span class="prize">대상 200만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.15 · 발표 2027.03</p>
+  <p class="note">제안서 PDF로 접수</p>
+</article>
+<article class="contest" data-status="wip">
+  <div class="c-top"><span class="num">10</span><span class="badge b-wip"><i></i>진행 중</span></div>
+  <h3>스토리리그 AI 영상 예고편 공모전 (STORY LEAGUE SEASON 0)</h3>
+  <p class="work">《마지막 로그인》</p>
+  <div class="c-line">
+    <span class="field">AI 영상</span>
+    <span class="prize">대상 200만 원 (총 400만 원)</span>
+  </div>
+  <p class="dates">마감 2027.01.30 · 발표 2027.03</p>
+  <p class="note">작품은 완성. 보호자 동의 확인하고 낼 예정</p>
+</article>
+<article class="contest" data-status="wip">
+  <div class="c-top"><span class="num">11</span><span class="badge b-wip"><i></i>진행 중</span></div>
+  <h3>YCU 숏폼 공모전</h3>
+  <div class="c-line">
+    <span class="field">숏폼 영상</span>
+    <span class="prize">대상 200만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.25</p>
+  <p class="note">보호자 서명이 필요해서 잠시 멈춰 둠</p>
+</article>
+<article class="contest" data-status="replied">
+  <div class="c-top"><span class="num">12</span><span class="badge b-rep"><i></i>회신 확인</span></div>
+  <h3>2027 상상인 신춘문예 — 시부문</h3>
+  <p class="work">시 5편</p>
+  <div class="c-line">
+    <span class="field">문학·시</span>
+    <span class="prize">각 부문 200만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.05 · 발표 2027.01.15~20경</p>
+</article>
+<article class="contest" data-status="wip">
+  <div class="c-top"><span class="num">13</span><span class="badge b-wip"><i></i>진행 중</span></div>
+  <h3>CUBE 2027 AI 신약 설계 공모전 — 루키 리그</h3>
+  <div class="c-line">
+    <span class="field">과학·AI</span>
+    <span class="prize">대상 200만 원 (루키 총 400만·전체 총상금 1,000만)</span>
+  </div>
+  <p class="dates">마감 2027.01.13 18:00</p>
+  <p class="note">참가 신청 완료. 보고서 쓰는 중</p>
+</article>
+<article class="contest" data-status="wip">
+  <div class="c-top"><span class="num">14</span><span class="badge b-wip"><i></i>진행 중</span></div>
+  <h3>2027 국가유산 재난안전 공모전</h3>
+  <p class="work">포스터 《먼저 보고, 먼저 막는다》</p>
+  <div class="c-line">
+    <span class="field">디자인·포스터</span>
+    <span class="prize">최우수 170만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.28 18:00</p>
+  <p class="note">포스터는 다 만들었고 주소 칸만 남음</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">15</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전</h3>
+  <p class="work">《바닷길이 열리면》 (3:01)</p>
+  <div class="c-line">
+    <span class="field">AI 음악·영상</span>
+    <span class="prize">금상 150만 원 (은 100만·동 50만·인기상 20만×10)</span>
+  </div>
+  <p class="dates">마감 2027.02.28</p>
+  <p class="note">유튜브에 공개로 올려 둠</p>
+  <div class="links"><a href="https://youtu.be/dEV_FhGDIxY" target="_blank" rel="noopener">유튜브에서 보기 <span>↗</span></a></div>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">16</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>왕건카레 AI 숏폼 공모전</h3>
+  <div class="c-line">
+    <span class="field">영상·숏폼</span>
+    <span class="prize">대상 100만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.11 · 본선 발표 2027.01.15 · 최종 01.22</p>
+  <p class="note">틱톡 영상은 본선 발표 때까지 공개 유지</p>
+  <div class="links"><a href="https://www.tiktok.com/@user8454278109606/video/7720655621569236231" target="_blank" rel="noopener">틱톡에서 보기 <span>↗</span></a></div>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">17</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>2026 복권기금 아이디어 공모전</h3>
+  <p class="work">《이음 25》</p>
+  <div class="c-line">
+    <span class="field">아이디어</span>
+    <span class="prize">최우수 100만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.31</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">18</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>2026 부산 미래 직업·평생교육 AI 영상 공모전</h3>
+  <p class="work">《내 이름 쓰는 날》 (56.5초)</p>
+  <div class="c-line">
+    <span class="field">AI 영상</span>
+    <span class="prize">1등 100만 원 (2등 50만·3등 30만×2)</span>
+  </div>
+  <p class="dates">마감 2026.12.23 · 결과 2027.01 · 시상식 01.27~28</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">19</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>세종사이버대학교 유튜버학과 AI숏폼 공모전</h3>
+  <p class="work">《AI가 못 그린 것》 (46.5초)</p>
+  <div class="c-line">
+    <span class="field">AI 숏폼</span>
+    <span class="prize">대상 50만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.21 · 시상 2026.12.26</p>
+  <p class="note">마감까지 유튜브에 공개 유지</p>
+  <div class="links"><a href="https://youtube.com/shorts/T48jrvhR4W0" target="_blank" rel="noopener">유튜브에서 보기 <span>↗</span></a></div>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">20</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>위티배너 현수막 디자인 공모전</h3>
+  <p class="work">「소셜투어 미술관 견학」 현수막 디자인</p>
+  <div class="c-line">
+    <span class="field">디자인</span>
+    <span class="prize">부문별 1등 30만 원 (총 180만 원)</span>
+  </div>
+  <p class="dates">마감 2026.12.31</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">21</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>제4회 국제청소년동화쓰기대회</h3>
+  <p class="work">동화 《삼 초 시계》</p>
+  <div class="c-line">
+    <span class="field">문학·동화</span>
+    <span class="prize">1등 30만 원</span>
+  </div>
+  <p class="dates">마감 2027.01.08 · 발표 2027.01.29</p>
+</article>
+<article class="contest" data-status="replied">
+  <div class="c-top"><span class="num">22</span><span class="badge b-rep"><i></i>회신 확인</span></div>
+  <h3>제2회 가장 4적인 공모전</h3>
+  <p class="work">4컷 만화 《0의 자리》</p>
+  <div class="c-line">
+    <span class="field">만화·4컷</span>
+    <span class="prize">베스트 4명 각 25만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.31 16:00 · 발표 2027.01</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">23</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>국민추천제 홍보문구 만들기 이벤트</h3>
+  <p class="work">「국민의 눈으로 찾은 인재, 대한민국의 내일로」</p>
+  <div class="c-line">
+    <span class="field">홍보문구</span>
+    <span class="prize">최우수 10만 원 (우수 5만·추첨 커피 쿠폰)</span>
+  </div>
+  <p class="dates">마감 2026.12.31 · 결과 2027.01</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">24</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>제1회 기프트하다 슬로건 공모전</h3>
+  <p class="work">「선물 고민 3분 컷, 기프트하다」 외 2편</p>
+  <div class="c-line">
+    <span class="field">슬로건</span>
+    <span class="prize">대상 5만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.31</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">25</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>캠코 소상공인 특별채무조정 프로그램 명칭 공모전</h3>
+  <p class="work">「다시웃음」</p>
+  <div class="c-line">
+    <span class="field">네이밍</span>
+    <span class="prize">총 200만 원</span>
+  </div>
+  <p class="dates">마감 2026.12.29 · 발표 2027.01</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">26</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>2026 가톨릭꽃동네대학교 생명존중 콘텐츠 공모전</h3>
+  <p class="work">수필 《속도를 맞추는 일》</p>
+  <div class="c-line">
+    <span class="field">문학·수필</span>
+    <span class="prize">총 350만 원 상당</span>
+  </div>
+  <p class="dates">마감 2026.12.22</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">27</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>박연 조선도착 400주년 기념 로고 공모전</h3>
+  <p class="work">《우정의 돛 (The Sails of Friendship)》</p>
+  <div class="c-line">
+    <span class="field">디자인·로고</span>
+    <span class="prize">대상 인천–암스테르담 왕복 항공권 (우수 30만 원 상품권)</span>
+  </div>
+  <p class="dates">마감 2027.01.15 · 발표 1월 마지막 주</p>
+</article>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">28</span><span class="badge b-done"><i></i>접수 완료</span></div>
+  <h3>2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트</h3>
+  <p class="work">「남원 광한루 IC」 제안</p>
+  <div class="c-line">
+    <span class="field">시민 의견</span>
+    <span class="prize">다이소 5천원권 55명·아메리카노 100명 (추첨)</span>
+  </div>
+  <p class="dates">마감 2026.12.21 · 당첨 발표 2026.12.24</p>
+</article>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="legend">
+      <div class="lg"><span class="badge b-done"><i></i>접수 완료</span><span>응모 끝. 결과 기다리는 중</span></div>
+      <div class="lg"><span class="badge b-rep"><i></i>회신 확인</span><span>주최 쪽에서 접수됐다고 답이 온 것</span></div>
+      <div class="lg"><span class="badge b-wip"><i></i>진행 중</span><span>아직 쓰는 중이거나 내기 전</span></div>
+    </div>
+    <div class="fine">1등 상금 총합 5,070만 원은 1등 상금이 공개된 24개 대회만 더한 값이다. 항공권(박연 로고), 추첨 경품(남원 IC), 총상금만 공개된 대회(캠코·꽃동네)는 뺐다. 결과 나오면 바로 반영한다.</div>
+    <div class="sign"><span>마지막 업데이트 2026.12.20</span><span>5090 챌린지</span></div>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.contest');
+  var shown = document.getElementById('shown');
+  var names = { all: '전체', done: '접수 완료', replied: '회신 확인', wip: '진행 중' };
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.toggle('active', c === chip); });
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function (el) {
+        var ok = (f === 'all' || el.dataset.status === f);
+        el.hidden = !ok;
+        if (ok) visible++;
+      });
+      shown.textContent = names[f] + ' ' + visible + '개 보는 중';
+    });
+  });
+})();
+</script>
+</body>
+</html>
