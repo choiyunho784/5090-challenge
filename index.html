@@ -5,185 +5,182 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>5090 챌린지 — 공모전 상금으로 RTX 5090 컴퓨터 사기</title>
 <meta name="description" content="공모전 상금으로 RTX 5090 풀세팅 본체를 사는 중. 지금까지 응모한 공모전 28개와 상금, 결과를 여기에 적어 둔다.">
-<meta name="theme-color" content="#06080b">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="공모전 상금으로 RTX 5090 컴퓨터 사기">
-<meta property="og:description" content="지금까지 응모한 공모전 28개 · 번 돈 0원 · 1등 상금 총합 5,070만 원. 도전 기록을 다 적어 둔 페이지.">
+<meta property="og:description" content="지금까지 응모한 공모전 28개 · 모은 돈 0원 · 목표 5,000,000원. 도전 기록을 다 적어 둔 페이지.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root {
-  --bg:#06080b; --panel:#0e1218; --panel2:#131922; --line:rgba(255,255,255,.075);
-  --text:#f1f5f9; --muted:#8a95a7; --dim:#5f6a7c;
-  --lime:#b8ff2c; --blue:#6cb6ff; --green:#4ade80; --amber:#fbbf24;
+  --bg:#ffffff; --soft:#f7f8fa; --soft2:#f2f4f6;
+  --line:#e8eaed; --line2:#d9dde3;
+  --text:#191f28; --text2:#4e5968; --muted:#8b95a1; --dim:#c3c9d1;
   --radius:16px;
 }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; }
 body {
-  margin:0; color:var(--text); line-height:1.5;
+  margin:0; background:var(--bg); color:var(--text); line-height:1.5;
   font-family:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", Roboto, sans-serif;
-  background:
-    radial-gradient(900px 480px at 50% -180px, rgba(184,255,44,.16), transparent 62%),
-    radial-gradient(700px 420px at 100% 2%, rgba(108,182,255,.10), transparent 60%),
-    var(--bg);
   -webkit-font-smoothing:antialiased;
   word-break:keep-all;
 }
-.wrap { max-width:980px; margin:0 auto; padding:18px 16px 56px; }
+.wrap { max-width:960px; margin:0 auto; padding:20px 18px 64px; }
 a { color:inherit; }
 
 /* top bar */
-.top { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:4px 2px 0; }
-.brand { display:flex; align-items:center; gap:8px; font-weight:800; letter-spacing:.08em; font-size:12px; }
-.brand .dot { width:8px; height:8px; border-radius:50%; background:var(--lime); box-shadow:0 0 0 4px rgba(184,255,44,.14), 0 0 14px rgba(184,255,44,.8); }
-.brand span.kr { letter-spacing:0; font-size:13px; color:var(--muted); font-weight:700; }
-.top .since { font-size:11px; color:var(--dim); font-variant-numeric:tabular-nums; }
+.top { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:4px 0 0; }
+.brand { display:flex; align-items:center; gap:7px; font-size:14px; font-weight:700; letter-spacing:-.01em; }
+.brand .dot { width:9px; height:9px; border-radius:50%; background:var(--text); }
+.brand .sep { width:1px; height:12px; background:var(--line2); }
+.brand .kr { font-size:13px; font-weight:500; color:var(--muted); }
+.top .since { font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
 
 /* hero */
-.hero { padding:26px 2px 6px; }
-.kicker {
-  display:inline-block; font-size:11px; font-weight:700; letter-spacing:.04em; color:var(--lime);
-  border:1px solid rgba(184,255,44,.35); background:rgba(184,255,44,.07); border-radius:999px; padding:4px 10px;
-}
-h1 {
-  margin:12px 0 10px; font-size:clamp(27px, 8.2vw, 52px); line-height:1.14; font-weight:900; letter-spacing:-.03em;
-  background:linear-gradient(96deg, #ffffff 0%, #d8ff8a 38%, #b8ff2c 55%, #45e6c0 80%, #6cb6ff 100%);
-  -webkit-background-clip:text; background-clip:text; color:transparent;
-}
+.hero { padding:36px 0 0; }
+.hero .eyebrow { font-size:13px; font-weight:600; color:var(--muted); }
+h1 { margin:10px 0 12px; font-size:clamp(28px, 7.8vw, 46px); line-height:1.16; font-weight:800; letter-spacing:-.035em; color:var(--text); }
 h1 .line2 { display:block; }
-.lead { margin:0; color:var(--muted); font-size:14.5px; max-width:640px; }
-.lead b { color:#dfe7f1; font-weight:700; }
+.lead { margin:0; color:var(--text2); font-size:15px; line-height:1.62; max-width:620px; }
+.lead b { color:var(--text); font-weight:700; }
+
+/* goal gauge */
+.goal { margin-top:26px; background:#fff; border:1px solid var(--line); border-radius:20px; padding:22px 20px 18px; }
+.goal-head { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.goal-label { font-size:13.5px; font-weight:600; color:var(--text2); }
+.goal-pct { font-size:clamp(20px, 5.2vw, 26px); font-weight:800; letter-spacing:-.02em; line-height:1; font-variant-numeric:tabular-nums; color:var(--text); }
+.goal-amount { margin-top:10px; display:flex; align-items:baseline; gap:7px; flex-wrap:wrap; }
+.goal-amount strong { font-size:clamp(32px, 8.8vw, 46px); font-weight:800; letter-spacing:-.035em; line-height:1; font-variant-numeric:tabular-nums; color:var(--text); }
+.goal-amount span { font-size:14px; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.gauge { margin-top:16px; height:16px; border-radius:999px; background:#eef1f4; overflow:hidden; position:relative; }
+.gauge i { display:block; height:100%; width:0%; border-radius:999px; background:var(--text); transition:width .4s ease; }
+.gauge-ticks { position:relative; height:15px; margin-top:7px; font-size:11px; color:var(--dim); font-variant-numeric:tabular-nums; letter-spacing:-.01em; }
+.gauge-ticks span { position:absolute; top:0; white-space:nowrap; }
+.gauge-ticks .t0 { left:0; }
+.gauge-ticks .t25 { left:25%; transform:translateX(-50%); }
+.gauge-ticks .t50 { left:50%; transform:translateX(-50%); }
+.gauge-ticks .t75 { left:75%; transform:translateX(-50%); }
+.gauge-ticks .t100 { right:0; }
+.goal-foot { margin-top:8px; display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.goal-foot b { color:var(--text2); font-weight:600; }
+.goal-note { margin:10px 0 0; font-size:12px; color:var(--muted); }
 
 /* stats */
-.stats { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-top:22px; }
-.stat {
-  position:relative; background:linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,0)) , var(--panel);
-  border:1px solid var(--line); border-radius:var(--radius); padding:14px 14px 13px; overflow:hidden;
-}
-.stat::after { content:""; position:absolute; inset:0 0 auto 0; height:1px; background:linear-gradient(90deg, transparent, rgba(255,255,255,.16), transparent); }
-.stat .lab { font-size:11.5px; color:var(--muted); font-weight:600; }
-.stat .val { margin-top:6px; font-size:clamp(21px, 5.6vw, 30px); font-weight:900; letter-spacing:-.02em; line-height:1.15; font-variant-numeric:tabular-nums; }
-.stat .sub { margin-top:5px; font-size:11.5px; color:var(--dim); }
-.stat.money .val { color:var(--lime); text-shadow:0 0 22px rgba(184,255,44,.35); }
-.stat.goal .val { font-size:clamp(17px, 4.6vw, 23px); }
-.stat.cnt .val { color:#cfe6ff; }
-.stat.sum .val { color:#ffe08a; }
-.stat.sum .val small, .stat.money .val small { font-size:.55em; font-weight:800; margin-left:2px; }
-
-/* progress */
-.prog { margin-top:12px; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:14px; }
-.prog .prow { display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:12px; color:var(--muted); }
-.prog .prow b { color:var(--text); font-size:13px; }
-.bar { margin-top:10px; height:10px; border-radius:999px; background:rgba(255,255,255,.07); overflow:hidden; position:relative; }
-.bar i { position:absolute; left:0; top:0; bottom:0; width:6px; border-radius:999px; background:var(--lime); box-shadow:0 0 14px rgba(184,255,44,.9); }
-.prog .pfoot { margin-top:8px; font-size:11.5px; color:var(--dim); }
+.stats { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; margin-top:10px; }
+.stat { background:var(--soft); border-radius:14px; padding:14px 14px 13px; }
+.stat .lab { font-size:12px; font-weight:600; color:var(--muted); }
+.stat .val { margin-top:6px; font-size:clamp(18px, 4.6vw, 24px); font-weight:800; letter-spacing:-.025em; line-height:1.15; font-variant-numeric:tabular-nums; color:var(--text); }
+.stat .val small { font-size:.62em; font-weight:700; margin-left:1px; color:var(--text2); }
+.stat .sub { margin-top:5px; font-size:11.5px; color:var(--muted); line-height:1.4; }
 
 /* section head + chips */
-.sec { margin-top:30px; display:flex; align-items:flex-end; justify-content:space-between; gap:10px; flex-wrap:wrap; }
-.sec h2 { margin:0; font-size:20px; font-weight:900; letter-spacing:-.02em; }
-.sec .sh { font-size:12px; color:var(--muted); }
-.chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+.sec { margin-top:38px; display:flex; align-items:flex-end; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.sec h2 { margin:0; font-size:20px; font-weight:800; letter-spacing:-.02em; }
+.sec .sh { font-size:12.5px; color:var(--muted); }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin-top:14px; }
 .chip {
-  appearance:none; font:inherit; font-size:12.5px; font-weight:700; color:var(--muted);
-  background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:8px 12px; cursor:pointer;
-  display:inline-flex; align-items:center; gap:6px; -webkit-tap-highlight-color:transparent;
+  appearance:none; font:inherit; font-size:12.5px; font-weight:600; color:var(--text2);
+  background:var(--soft2); border:0; border-radius:999px; padding:8px 12px; cursor:pointer;
+  display:inline-flex; align-items:center; gap:5px; -webkit-tap-highlight-color:transparent;
 }
-.chip b { font-weight:800; font-size:11.5px; color:var(--dim); font-variant-numeric:tabular-nums; }
-.chip.active { color:#0b1200; background:var(--lime); border-color:var(--lime); }
-.chip.active b { color:rgba(11,18,0,.7); }
-.shown { margin-top:10px; font-size:11.5px; color:var(--dim); }
+.chip b { font-weight:700; font-size:11.5px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.chip.active { color:#fff; background:var(--text); }
+.chip.active b { color:rgba(255,255,255,.7); }
+.shown { margin-top:12px; font-size:12px; color:var(--muted); }
 
 /* list */
-.list { display:grid; gap:12px; margin-top:12px; }
-@media (min-width:760px) {
-  .stats { grid-template-columns:repeat(4, minmax(0,1fr)); }
-  .list { grid-template-columns:1fr 1fr; }
-  .hero { padding-top:40px; }
-}
+.list { display:grid; gap:10px; margin-top:10px; }
 .contest {
-  position:relative; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:15px 15px 14px;
-  display:flex; flex-direction:column; gap:6px; overflow:hidden;
+  background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:16px 16px 15px;
+  display:flex; flex-direction:column; gap:6px;
 }
 .contest[hidden] { display:none; }
-.contest::before {
-  content:""; position:absolute; left:0; top:0; bottom:0; width:3px;
-  background:linear-gradient(180deg, var(--lime), rgba(184,255,44,0));
-  opacity:.0; transition:opacity .2s;
-}
-.contest:hover::before { opacity:.9; }
 .c-top { display:flex; align-items:center; justify-content:space-between; gap:10px; }
-.num { font-size:11.5px; font-weight:800; color:var(--dim); letter-spacing:.06em; font-variant-numeric:tabular-nums; }
-.badge { display:inline-flex; align-items:center; gap:6px; font-size:11.5px; font-weight:800; border-radius:999px; padding:4px 9px 4px 8px; white-space:nowrap; }
-.badge i { width:6px; height:6px; border-radius:50%; background:currentColor; }
-.b-done { color:var(--blue); background:rgba(108,182,255,.11); }
-.b-rep { color:var(--green); background:rgba(74,222,128,.11); }
-.b-wip { color:var(--amber); background:rgba(251,191,36,.11); }
-.contest h3 { margin:2px 0 0; font-size:16px; line-height:1.32; font-weight:800; letter-spacing:-.01em; }
-.work { margin:0; font-size:13px; color:#c9d3e1; font-weight:600; }
-.c-line { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 8px; margin-top:2px; }
-.field { font-size:11px; font-weight:700; color:#b7c2d3; background:rgba(255,255,255,.06); border:1px solid var(--line); border-radius:6px; padding:2px 6px; white-space:nowrap; }
-.prize { font-size:13.5px; font-weight:800; color:var(--lime); }
+.num { font-size:12px; font-weight:600; color:var(--dim); letter-spacing:.03em; font-variant-numeric:tabular-nums; }
+.badge { display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-weight:600; border-radius:999px; padding:4px 9px; white-space:nowrap; }
+.badge i { width:5px; height:5px; border-radius:50%; background:currentColor; }
+.b-done { color:#3d6fd8; background:#eef3fc; }
+.b-rep { color:#0e8a72; background:#e8f6f2; }
+.b-wip { color:#b26a00; background:#fdf2e2; }
+.contest h3 { margin:1px 0 0; font-size:16px; line-height:1.38; font-weight:700; letter-spacing:-.015em; color:var(--text); }
+.work { margin:0; font-size:13px; color:var(--text2); font-weight:500; }
+.c-line { display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; margin-top:2px; }
+.field { font-size:11px; font-weight:600; color:var(--text2); background:var(--soft2); border-radius:6px; padding:3px 7px; white-space:nowrap; }
+.prize { font-size:13.5px; font-weight:700; color:var(--text); }
 .dates { margin:0; font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
-.note { margin:0; font-size:12px; color:#98a3b5; }
+.note { margin:0; font-size:12px; color:var(--muted); }
 .note::before { content:"→ "; color:var(--dim); }
-.links { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
+.links { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
 .links a {
-  display:inline-flex; align-items:center; gap:5px; text-decoration:none; font-size:12px; font-weight:700;
-  color:#d9f99d; background:rgba(184,255,44,.08); border:1px solid rgba(184,255,44,.28); border-radius:999px; padding:5px 10px;
+  display:inline-flex; align-items:center; gap:4px; text-decoration:none; font-size:12px; font-weight:600;
+  color:var(--text2); background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:6px 10px;
 }
-.links a span { font-size:11px; opacity:.8; }
+.links a:hover { background:var(--soft2); }
+.links a span { font-size:11px; color:var(--muted); }
 
 /* foot */
-.foot { margin-top:26px; border-top:1px solid var(--line); padding-top:16px; font-size:12px; color:var(--muted); display:grid; gap:10px; }
-.legend { display:grid; gap:6px; }
-.legend .lg { display:flex; align-items:baseline; gap:8px; }
-.legend .lg .badge { flex:none; transform:translateY(2px); }
-.fine { font-size:11.5px; color:var(--dim); }
-.sign { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:11.5px; color:var(--dim); }
+.foot { margin-top:38px; border-top:1px solid var(--line); padding-top:18px; font-size:12px; color:var(--muted); display:grid; gap:12px; }
+.legend { display:grid; gap:7px; }
+.legend .lg { display:flex; align-items:center; gap:8px; }
+.legend .lg .badge { flex:none; }
+.fine { font-size:12px; color:var(--muted); line-height:1.6; }
+.sign { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:12px; color:var(--dim); }
+
+@media (min-width:760px) {
+  .wrap { padding:26px 24px 72px; }
+  .hero { padding-top:52px; }
+  .goal { padding:28px 28px 22px; }
+  .gauge { height:18px; }
+  .list { grid-template-columns:1fr 1fr; gap:12px; }
+}
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <header class="top">
-    <div class="brand"><span class="dot"></span>5090 CHALLENGE <span class="kr">· 공모전 기록장</span></div>
+    <div class="brand"><span class="dot"></span>5090 챌린지 <span class="sep"></span> <span class="kr">공모전 기록장</span></div>
     <div class="since">2026.12.18 시작</div>
   </header>
 
   <section class="hero">
-    <span class="kicker">공모전 상금으로 컴퓨터 바꾸기 프로젝트</span>
+    <div class="eyebrow">공모전 상금으로 컴퓨터 바꾸기</div>
     <h1>공모전 상금으로<span class="line2">RTX 5090 컴퓨터 사기</span></h1>
     <p class="lead">아이디어, 영상, 글, 디자인 가리지 않고 공모전에 나가고 있다. <b>상금만 모아서 RTX 5090 풀세팅 본체</b>를 사는 게 목표. 응모한 공모전은 하나도 빠짐없이 여기에 적어 둔다.</p>
   </section>
 
+  <section class="goal" aria-label="RTX 5090 본체 목표 게이지">
+    <div class="goal-head">
+      <span class="goal-label">RTX 5090 본체 목표 게이지</span>
+      <span class="goal-pct">0%</span>
+    </div>
+    <div class="goal-amount"><strong>0원</strong><span>/ 5,000,000원</span></div>
+    <div class="gauge" role="progressbar" aria-valuemin="0" aria-valuemax="5000000" aria-valuenow="0" aria-valuetext="0원 / 5,000,000원 (0%)"><i></i></div>
+    <div class="gauge-ticks" aria-hidden="true"><span class="t0">0</span><span class="t25">125만</span><span class="t50">250만</span><span class="t75">375만</span><span class="t100">500만</span></div>
+    <div class="goal-foot">
+      <span>현재 모은 돈 <b>0원</b></span>
+      <span>목표 <b>5,000,000원</b></span>
+    </div>
+    <p class="goal-note">아직 결과 나온 공모전이 없어서 0%. 상금이 들어오면 이 게이지부터 찬다. 목표까지 5,000,000원 남음.</p>
+  </section>
+
   <section class="stats" aria-label="요약">
-    <div class="stat money">
-      <div class="lab">지금까지 번 돈</div>
-      <div class="val">0<small>원</small></div>
-      <div class="sub">아직 결과 나온 공모전이 없음</div>
-    </div>
-    <div class="stat goal">
-      <div class="lab">목표</div>
-      <div class="val">RTX 5090<br>풀세팅 본체</div>
-      <div class="sub">받은 상금 전부 여기에</div>
-    </div>
-    <div class="stat cnt">
+    <div class="stat">
       <div class="lab">도전한 공모전</div>
-      <div class="val">28<small style="font-size:.55em;font-weight:800;margin-left:2px">개</small></div>
-      <div class="sub">접수 완료 22 · 진행 중 6</div>
+      <div class="val">28<small>개</small></div>
+      <div class="sub">접수 완료 23 · 진행 중 5</div>
     </div>
-    <div class="stat sum">
+    <div class="stat">
       <div class="lab">1등 상금 총합</div>
       <div class="val">5,070<small>만 원</small></div>
       <div class="sub">1등 상금이 공개된 24개 대회 합계</div>
     </div>
-  </section>
-
-  <section class="prog" aria-label="진행률">
-    <div class="prow"><span>모은 돈 <b>0원</b></span><span>목표 <b>RTX 5090 풀세팅 본체</b></span></div>
-    <div class="bar"><i></i></div>
-    <div class="pfoot">0% · 아직 걸음마 단계. 첫 상금 들어오면 여기부터 바뀐다.</div>
+    <div class="stat">
+      <div class="lab">지금까지 번 돈</div>
+      <div class="val">0원</div>
+      <div class="sub">아직 결과 나온 대회 없음</div>
+    </div>
   </section>
 
   <section>
@@ -193,9 +190,9 @@ h1 .line2 { display:block; }
     </div>
     <div class="chips" role="group" aria-label="상태 필터">
       <button class="chip active" data-filter="all">전체 <b>28</b></button>
-      <button class="chip" data-filter="done">접수 완료 <b>18</b></button>
+      <button class="chip" data-filter="done">접수 완료 <b>19</b></button>
       <button class="chip" data-filter="replied">회신 확인 <b>4</b></button>
-      <button class="chip" data-filter="wip">진행 중 <b>6</b></button>
+      <button class="chip" data-filter="wip">진행 중 <b>5</b></button>
     </div>
     <div class="shown" id="shown">전체 28개 보는 중</div>
     <div class="list" id="list">
@@ -327,15 +324,15 @@ h1 .line2 { display:block; }
   </div>
   <p class="dates">마감 2027.01.05 · 발표 2027.01.15~20경</p>
 </article>
-<article class="contest" data-status="wip">
-  <div class="c-top"><span class="num">13</span><span class="badge b-wip"><i></i>진행 중</span></div>
+<article class="contest" data-status="done">
+  <div class="c-top"><span class="num">13</span><span class="badge b-done"><i></i>접수 완료</span></div>
   <h3>CUBE 2027 AI 신약 설계 공모전 — 루키 리그</h3>
   <div class="c-line">
     <span class="field">과학·AI</span>
     <span class="prize">대상 200만 원 (루키 총 400만·전체 총상금 1,000만)</span>
   </div>
-  <p class="dates">마감 2027.01.13 18:00</p>
-  <p class="note">참가 신청 완료. 보고서 쓰는 중</p>
+  <p class="dates">마감 2027.01.13 18:00 · 결과 발표 2027.01.22</p>
+  <p class="note">보고서·재현자료 제출 완료</p>
 </article>
 <article class="contest" data-status="wip">
   <div class="c-top"><span class="num">14</span><span class="badge b-wip"><i></i>진행 중</span></div>
